@@ -110,3 +110,10 @@ $ cd vue
 $ npm run dev
 # http://localhost:8080に接続して表示できればOK
 ```
+
+## nginx.confの作成
+
+```shell
+$ mkdir -r frontend/vue/nginx/work
+$ touch frontend/vue/nginx/work/nginx.conf
+```
