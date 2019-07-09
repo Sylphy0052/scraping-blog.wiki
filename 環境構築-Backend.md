@@ -8,7 +8,10 @@
 ~/G/s/backend ❯❯❯ tree
 .
 ├── Dockerfile
-├── requirements.txt
-├── run.py
-└── uwsig.ini
+└── python
+    ├── requirements.txt
+    ├── run.py
+    └── uwsig.ini
+
+1 directory, 4 files
 ```
