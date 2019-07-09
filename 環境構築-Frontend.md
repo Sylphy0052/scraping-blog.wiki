@@ -117,3 +117,24 @@ $ npm run dev
 $ mkdir -r frontend/vue/nginx/work
 $ touch frontend/vue/nginx/work/nginx.conf
 ```
+
+```shell
+~/G/s/frontend ❯❯❯ tree -L 2
+.
+├── Dockerfile
+├── nginx
+│   └── work
+└── vue
+    ├── README.md
+    ├── build
+    ├── config
+    ├── index.html
+    ├── node_modules
+    ├── package-lock.json
+    ├── package.json
+    ├── src
+    ├── static
+    └── test
+
+9 directories, 5 files
+```
