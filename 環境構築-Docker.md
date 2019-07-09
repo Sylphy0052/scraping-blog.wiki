@@ -30,9 +30,9 @@ Docker version 18.09.2, build 6247962
 ```
 
 ```shell
-# buildする．(初回かなり時間かかる)
+# buildする(初回かなり時間かかる)
 $ docker-compose build
-# Docker起動
+# Docker起動(初回死ぬほど時間かかる)
 docker-compose up
 ```
 
