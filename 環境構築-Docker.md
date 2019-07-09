@@ -12,17 +12,26 @@ Docker version 18.09.2, build 6247962
 
 3. フロントにnginxコンテナ(Vue.js)，バックにPythonコンテナとmysqlコンテナを配置する
 
-## フロントエンド
+## 実行
+```shell
+~/G/scraping-blog ❯❯❯ tree -L 2
+.
+├── backend
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   ├── run.py
+│   └── uwsig.ini
+├── docker-compose.yml
+├── frontend
+│   ├── Dockerfile
+│   ├── nginx
+│   └── vue
+└── mysql
+```
 
-`/frontend/vue/Dockerfile` を作成する．
+```shell
 
-Dockerイメージのビルド: `docker build -t vuejs-cookbook/dockerize-vuejs-app .`
-
-DockerコンテナでVue.jsアプリケーションを実行
-
-`docker run -it -p 8080:8080 --rm --name dockerize-vuejs-app-1 vuejs-cookbook/dockerize-vuejs-app`
-
-`localhost:8080` でアクセスできればOK!
+```
 
 ## Memo
 ### Dockerコマンド
