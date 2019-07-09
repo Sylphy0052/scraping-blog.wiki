@@ -18,19 +18,20 @@ Docker version 18.09.2, build 6247962
 .
 ├── backend
 │   ├── Dockerfile
-│   ├── requirements.txt
-│   ├── run.py
-│   └── uwsig.ini
+│   └── python
 ├── docker-compose.yml
 ├── frontend
 │   ├── Dockerfile
 │   ├── nginx
 │   └── vue
 └── mysql
+
+6 directories, 4 files
 ```
 
 ```shell
-
+docker-compose build
+docker-compose up
 ```
 
 ## Memo
